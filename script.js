@@ -6,7 +6,7 @@ const downloadBtn = document.getElementById('download-btn');
 let chatMemory = [];
 
 // Substitua pelo seu token Hugging Face
-const HF_API_KEY = 'COLOQUE_SEU_TOKEN_AQUI';
+const HF_API_KEY = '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';
 const MODEL_URL = 'https://api-inference.huggingface.co/models/gpt2';
 
 // Envia mensagem do usuário
@@ -108,3 +108,4 @@ async function getAIResponse(message){
         console.error(error);
     }
 }
+
